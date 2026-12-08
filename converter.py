@@ -39,7 +39,7 @@ def fahrenheit_to_celsius(fahrenheit):
     _require_number(fahrenheit)
     if fahrenheit < ABSOLUTE_ZERO_F:
         raise ValueError(f"溫度不可低於絕對零度 {ABSOLUTE_ZERO_F} °F")
-    return (fahrenheit - 32) * 9 / 5
+    return (fahrenheit - 32) * 5 / 9
 
 
 def _validate_distance(value):
