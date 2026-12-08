@@ -1,0 +1,8 @@
+# Python 執行時產生的快取檔
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 虛擬環境與編輯器設定
+.venv/
+.vscode/
